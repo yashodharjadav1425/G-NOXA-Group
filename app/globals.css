@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+/* 🧠 Define your design system */
+@theme {
+  /* 🎨 Font families */
+  --font-poppins: "Poppins", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+
+  /* 🌿 Brand Colors (from logo) */
+  --color-gold: #C4A05B;
+  --color-gold-dark: #B58F45;
+  --color-magenta: #D83D9F;
+  --color-magenta-dark: #B73284;
+
+  /* ⚫ Dark Mode Base */
+  --color-slate-900: #0F172A; /* For navbar/footer */
+  --color-slate-800: #1E293B;
+
+  /* ⚪ Light Mode Base */
+  --color-background: #F8F8F8;
+  --color-surface: #FFFFFF;
+  --color-border: #E5E5E5;
+
+  /* 🖋️ Text Colors */
+  --color-text-primary: #1A1A1A;
+  --color-text-secondary: #525252;
+  --color-text-light: #F8FAFC;
+
+  /* 🧭 Utility Shades */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+}
+
+/* 🌐 Global Resets */
+html, body {
+  overflow-x: hidden;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  scroll-behavior: smooth;
+}
+
+/* ✍️ Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-poppins);
+  font-weight: 600;
+}
+
+p, a, span, li {
+  font-family: var(--font-roboto);
+}
+
+
+/* 🪶 Utility Layer */
+@layer utilities {
+  .font-poppins {
+    font-family: var(--font-poppins);
+  }
+
+  .font-roboto {
+    font-family: var(--font-roboto);
+  }
+
+  /* Shimmer animation for button */
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  .animate-shimmer {
+    animation: shimmer 1.5s ease-in-out infinite;
+  }
+}

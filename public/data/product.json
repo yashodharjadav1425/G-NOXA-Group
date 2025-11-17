@@ -1,0 +1,114 @@
+[
+  {
+    "category": "Nitrates",
+    "products": [
+      { "name": "Potassium Nitrate", "price": 100, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Sodium Nitrate", "price": 90, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Calcium Nitrate", "price": 95, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Ammonium Nitrate", "price": 110, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Barium Nitrate", "price": 125, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Lead Nitrate", "price": 150, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Strontium Nitrate", "price": 130, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Nickel Nitrate", "price": 140, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Copper Nitrate", "price": 135, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Zinc Nitrate", "price": 120, "unit": "Kg", "image": "/images/products/image1.png" }
+    ],
+    "description": "We are a leading real estate company committed to delivering premium residential and commercial projects. With a focus on quality construction, customer satisfaction, and innovation, we strive to create spaces that truly inspire modern living."
+  },
+  {
+    "category": "Sulfates",
+    "products": [
+      { "name": "Magnesium Sulfate", "price": 65, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Copper Sulfate", "price": 135, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Zinc Sulfate", "price": 140, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Ferrous Sulfate", "price": 55, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Sodium Sulfate", "price": 70, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Ammonium Sulfate", "price": 85, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Calcium Sulfate", "price": 95, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Nickel Sulfate", "price": 155, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Manganese Sulfate", "price": 145, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Potassium Sulfate", "price": 100, "unit": "Kg", "image": "/images/products/image1.png" }
+    ],
+    "description": "We are a leading real estate company committed to delivering premium residential and commercial projects. With a focus on quality construction, customer satisfaction, and innovation, we strive to create spaces that truly inspire modern living."
+  },
+  {
+    "category": "Chlorides",
+    "products": [
+      { "name": "Calcium Chloride", "price": 85, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Ammonium Chloride", "price": 95, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Sodium Chloride", "price": 25, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Magnesium Chloride", "price": 60, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Zinc Chloride", "price": 140, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Ferric Chloride", "price": 120, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Potassium Chloride", "price": 90, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Barium Chloride", "price": 110, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Nickel Chloride", "price": 160, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Cobalt Chloride", "price": 170, "unit": "Kg", "image": "/images/products/image1.png" }
+    ],
+    "description": "We are a leading real estate company committed to delivering premium residential and commercial projects. With a focus on quality construction, customer satisfaction, and innovation, we strive to create spaces that truly inspire modern living."
+  },
+  {
+    "category": "Acids",
+    "products": [
+      { "name": "Citric Acid Monohydrate", "price": 95, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Boric Acid Powder", "price": 110, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Hydrochloric Acid", "price": 55, "unit": "Litre", "image": "/images/products/image.png" },
+      { "name": "Sulfuric Acid", "price": 65, "unit": "Litre", "image": "/images/products/image1.png" },
+      { "name": "Nitric Acid", "price": 80, "unit": "Litre", "image": "/images/products/image.png" },
+      { "name": "Phosphoric Acid", "price": 75, "unit": "Litre", "image": "/images/products/image1.png" },
+      { "name": "Acetic Acid", "price": 60, "unit": "Litre", "image": "/images/products/image.png" },
+      { "name": "Formic Acid", "price": 70, "unit": "Litre", "image": "/images/products/image1.png" },
+      { "name": "Oxalic Acid", "price": 90, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Tartaric Acid", "price": 100, "unit": "Kg", "image": "/images/products/image1.png" }
+    ],
+    "description": "We are a leading real estate company committed to delivering premium residential and commercial projects. With a focus on quality construction, customer satisfaction, and innovation, we strive to create spaces that truly inspire modern living."
+  },
+  {
+    "category": "Carbonates",
+    "products": [
+      { "name": "Sodium Bicarbonate", "price": 45, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Calcium Carbonate", "price": 80, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Potassium Carbonate", "price": 120, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Ammonium Carbonate", "price": 110, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Lithium Carbonate", "price": 300, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Magnesium Carbonate", "price": 100, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Zinc Carbonate", "price": 150, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Manganese Carbonate", "price": 130, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Strontium Carbonate", "price": 140, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Barium Carbonate", "price": 160, "unit": "Kg", "image": "/images/products/image1.png" }
+    ],
+    "description": "We are a leading real estate company committed to delivering premium residential and commercial projects. With a focus on quality construction, customer satisfaction, and innovation, we strive to create spaces that truly inspire modern living."
+  },
+  {
+    "category": "Oxides",
+    "products": [
+      { "name": "Zinc Oxide", "price": 150, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Calcium Oxide", "price": 90, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Magnesium Oxide", "price": 110, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Iron Oxide", "price": 100, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Aluminium Oxide", "price": 120, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Manganese Oxide", "price": 130, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Titanium Dioxide", "price": 140, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Copper Oxide", "price": 160, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Nickel Oxide", "price": 155, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Chromium Oxide", "price": 165, "unit": "Kg", "image": "/images/products/image1.png" }
+    ],
+    "description": "We are a leading real estate company committed to delivering premium residential and commercial projects. With a focus on quality construction, customer satisfaction, and innovation, we strive to create spaces that truly inspire modern living."
+  },
+  {
+    "category": "Others",
+    "products": [
+      { "name": "Ammonium Phosphate", "price": 120, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Sodium Hypochlorite", "price": 70, "unit": "Litre", "image": "/images/products/image1.png" },
+      { "name": "Potassium Permanganate", "price": 160, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Sodium Silicate", "price": 85, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Calcium Phosphate", "price": 130, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Ammonium Dichromate", "price": 190, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Sodium Thiosulfate", "price": 75, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Sodium Acetate", "price": 95, "unit": "Kg", "image": "/images/products/image1.png" },
+      { "name": "Alum (Potassium Aluminum Sulfate)", "price": 105, "unit": "Kg", "image": "/images/products/image.png" },
+      { "name": "Ammonium Dichromate", "price": 185, "unit": "Kg", "image": "/images/products/image1.png" }
+    ],
+    "description": "We are a leading real estate company committed to delivering premium residential and commercial projects. With a focus on quality construction, customer satisfaction, and innovation, we strive to create spaces that truly inspire modern living."
+  }
+]
